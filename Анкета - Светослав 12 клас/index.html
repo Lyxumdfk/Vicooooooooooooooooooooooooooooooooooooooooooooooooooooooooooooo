@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Анкета</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form onsubmit="event.preventDefault();">
+        <section class="info">
+
+            <h1>Анкета</h1>
+
+            <p>
+                Избор на файл:
+                <input type="file">
+            </p>
+
+            <p>
+                Въведете три имена:
+                <input type="text">
+            </p>
+
+            <p>
+                Пол:
+                <input type="radio" name="gender"> Жена
+                <input type="radio" name="gender"> Мъж
+            </p>
+
+            <p>
+                Изберете град/село:
+                <select>
+                    <option>София</option>
+                    <option>Сливен</option>
+                    <option>Пловдив</option>
+                    <option>Варна</option>
+                    <option>Бургас</option>
+                    <option>Друго</option>
+                </select>
+            </p>
+
+            <p>
+                Адрес:
+                <input type="text">
+            </p>
+
+            <p>
+                Училище:
+                <input type="text">
+            </p>
+
+            <p>
+                Изберете клас:
+                <select>
+                    <option>8 клас</option>
+                    <option>9 клас</option>
+                    <option>10 клас</option>
+                    <option>11 клас</option>
+                    <option>12 клас</option>
+                </select>
+            </p>
+
+        </section>
+
+        <hr>
+
+        <section class="questions">
+
+            <h2>Въпроси</h2>
+
+            <p>1. Какви профилиращи предмети изучавате в училище?</p>
+
+            <label><input type="checkbox"> Математика</label>
+            <label><input type="checkbox"> Информатика</label>
+            <label><input type="checkbox"> Физика</label>
+            <label><input type="checkbox"> Химия</label>
+            <label><input type="checkbox"> Биология</label>
+            <label><input type="checkbox"> Други</label>
+
+            <button type="submit">Submit</button>
+
+        </section>
+    </form>
+
+</body>
+</html>
